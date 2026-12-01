@@ -8,7 +8,7 @@ of the first things an incident responder checks. persistcheck does that check i
 tagged with the matching [MITRE ATT&CK](https://attack.mitre.org/) technique.
 
 It is a sibling of [authwatch](https://github.com/Cmalasuk13/authwatch) (which spots attacks in logs) and
-[winaudit](https://github.com/Cmalasuk13/windows-audit) (which checks settings). Those two look at what happened and how a
+[winaudit](https://github.com/Cmalasuk13/WinAudit) (which checks settings). Those two look at what happened and how a
 machine is configured. This one looks for what an attacker would leave behind.
 
 > **Status:** the decision logic has unit tests (Pester). Add a real screenshot of your own run to this README once you
